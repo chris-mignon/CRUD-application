@@ -1,4 +1,4 @@
-<?php
+ <?php
 /* Database credentials. Assuming you are running MySQL
 server with default setting (user 'root' with no password) */
 define('DB_SERVER', 'mysql-f9fc5a-dspmosfet-d487.j.aivencloud.com');
